@@ -4,8 +4,8 @@ Single Page Application (SPA) hecha con **React** que simula una plataforma de m
 
 Proyecto del bootcamp **Desarrollador Web Front-End 2 — Kodigo** (Módulo 4: Desarrollo Frontend con React).
 
-- 🌐 **Demo en producción:** _(enlace pendiente)_
-- 📦 **Repositorio:** _(enlace pendiente)_
+- 🌐 **Demo en producción:** https://kodigo-music-wdfrt2.netlify.app
+- 📦 **Repositorio:** https://github.com/OliverZunigaCimberton/kodigo-music
 
 ## ✨ Funcionalidades
 
