@@ -1,0 +1,88 @@
+:root {
+  /* Colores */
+  --bg: #0b0a12;
+  --surface: #15131f;
+  --surface-2: #1e1b2c;
+  --surface-3: #2a2640;
+  --border: #2c2843;
+  --text: #f1eefa;
+  --muted: #a49fbd;
+  --accent: #a855f7;
+  --accent-2: #ec4899;
+  --accent-soft: rgba(168, 85, 247, 0.16);
+  --gradient: linear-gradient(135deg, var(--accent), var(--accent-2));
+  --danger: #fb7185;
+  --success: #34d399;
+
+  /* Medidas */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --sidebar-width: 240px;
+  --player-height: 84px;
+  --tabbar-height: 64px;
+  --topbar-height: 56px;
+
+  font-family: 'Plus Jakarta Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Texto solo para lectores de pantalla */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

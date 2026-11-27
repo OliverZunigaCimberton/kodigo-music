@@ -1,0 +1,96 @@
+export const GENRES = [
+  'Pop',
+  'Rock',
+  'Reggaetón',
+  'Electrónica',
+  'Indie',
+  'Jazz',
+  'Hip-Hop',
+  'Cumbia',
+]
+
+// Cada portada es un degradado entre estos dos colores
+export const COVERS = {
+  violeta: ['#7c3aed', '#db2777'],
+  oceano: ['#0ea5e9', '#4f46e5'],
+  atardecer: ['#f97316', '#e11d48'],
+  bosque: ['#10b981', '#0f766e'],
+  dorado: ['#f59e0b', '#b45309'],
+  medianoche: ['#475569', '#1e1b4b'],
+}
+
+// Canciones ficticias de ejemplo (duration en segundos)
+export const INITIAL_SONGS = [
+  {
+    id: 'kodigo-1',
+    title: 'Luna de Neón',
+    artist: 'Los Satélites',
+    album: 'Órbita Nocturna',
+    genre: 'Pop',
+    duration: 214,
+    cover: 'violeta',
+  },
+  {
+    id: 'kodigo-2',
+    title: 'Código Binario',
+    artist: 'Pixel Fénix',
+    album: 'Compilando Sueños',
+    genre: 'Electrónica',
+    duration: 247,
+    cover: 'oceano',
+  },
+  {
+    id: 'kodigo-3',
+    title: 'Volcán Dormido',
+    artist: 'Tierra Roja',
+    album: 'Magma',
+    genre: 'Rock',
+    duration: 198,
+    cover: 'atardecer',
+  },
+  {
+    id: 'kodigo-4',
+    title: 'Café a las 3',
+    artist: 'Marina Lux',
+    album: 'Tardes Lentas',
+    genre: 'Jazz',
+    duration: 263,
+    cover: 'dorado',
+  },
+  {
+    id: 'kodigo-5',
+    title: 'Ritmo de Barrio',
+    artist: 'DJ Cometa',
+    album: 'Calle Sonora',
+    genre: 'Reggaetón',
+    duration: 186,
+    cover: 'atardecer',
+  },
+  {
+    id: 'kodigo-6',
+    title: 'Hojas de Papel',
+    artist: 'El Jardín Secreto',
+    album: 'Raíces',
+    genre: 'Indie',
+    duration: 229,
+    cover: 'bosque',
+  },
+  {
+    id: 'kodigo-7',
+    title: 'Versos en la Azotea',
+    artist: 'MC Brújula',
+    album: 'Norte Sur',
+    genre: 'Hip-Hop',
+    duration: 205,
+    cover: 'medianoche',
+  },
+  {
+    id: 'kodigo-8',
+    title: 'Baila Conmigo Lucía',
+    artist: 'La Sonora del Volcán',
+    album: 'Fiesta Tropical',
+    genre: 'Cumbia',
+    duration: 241,
+    cover: 'violeta',
+  },
+]
